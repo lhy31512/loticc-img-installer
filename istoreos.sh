@@ -3,10 +3,10 @@ mkdir -p openwrt
 
 REPO="wukongdaily/img-installer"
 TAG="2026-12-17"
-FILE_NAME="2026-12-15--generic-squashfs-combined-efi.img.gz"
+FILE_NAME="istoreos-25.12.6-2026112721-x86-64-squashfs-combined-efi.img.gz"
 OUTPUT_PATH="openwrt/istoreos.img.gz"
 #DOWNLOAD_URL=$(curl -s https://api.github.com/repos/$REPO/releases/tags/$TAG | jq -r '.assets[] | select(.name == "'"$FILE_NAME"'") | .browser_download_url')
-DOWNLOAD_URL="http://xp.lh66.de5.net:4126/openwrt/$FILE_NAME"
+DOWNLOAD_URL="https://dl.istoreos.com/iStoreOS/x86_64_efi/$FILE_NAME"
 
 if [[ -z "$DOWNLOAD_URL" ]]; then
   echo "错误：未找到文件 $FILE_NAME"
